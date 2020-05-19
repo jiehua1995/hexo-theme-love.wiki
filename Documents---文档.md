@@ -1,4 +1,4 @@
-Welcome to the hexo-theme-love wiki!
+## 说明文档 / REAMD.md Files
 
 [English README.md](https://github.com/jiehua1995/hexo-theme-love/wiki/English-README.md)
 
