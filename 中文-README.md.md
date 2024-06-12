@@ -58,7 +58,7 @@ date:
 
 ## 贡献者
 
-<a href="https://github.com/jiehua1995"><img src="https://blog.jiehua1995.xyz/img/avatar.jpeg" height="30px"></img></a>
+<a href="https://github.com/jiehua1995"><img src="https://avatars.githubusercontent.com/u/31189087?v=4" height="30px"></img></a>
 
 ## License
 MIT
